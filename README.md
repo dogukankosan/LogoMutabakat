@@ -1,5 +1,8 @@
 # Logo Mutabakat
 
+<img width="800" height="408" alt="11" src="https://github.com/user-attachments/assets/9496b60b-9dc5-46ed-b5a4-ac3105eb7230" />
+
+
 Logo ERP kullanan firmalar için cari hesap mutabakat uygulaması. Cari bakiyeleri Logo veritabanından okur, mutabakat PDF'i oluşturur ve müşterilere **e-posta** veya **WhatsApp** ile gönderir. Müşteri yanıtları (onay / ret) web servis üzerinden toplanır ve uygulamada raporlanır.
 
 ## Özellikler
